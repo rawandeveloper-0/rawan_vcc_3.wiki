@@ -10,3 +10,9 @@ Steps:
 4. Start the brewing process.
 
 For licensing information see the License file in the repository.
+
+
+<hr>
+<footer>
+&copy; 2026 Smart Coffee Machine Project
+</footer>
