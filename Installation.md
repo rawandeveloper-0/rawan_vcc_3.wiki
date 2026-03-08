@@ -5,3 +5,8 @@
 3. Review the documentation and project files.
 
 This project is documentation-based and does not require software installation.
+
+<hr>
+<footer>
+&copy; 2026 Smart Coffee Machine Project
+</footer>
