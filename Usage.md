@@ -13,7 +13,7 @@ Steps:
 
 For license information see the project license file.
 
-https://github.com/rawandeveloper-0/rawan_vcc_3/blob/main/LICENSE
+[MIT License](https://github.com/rawandeveloper-0/rawan_vcc_3/blob/main/LICENSE)
 
 
 <hr>
