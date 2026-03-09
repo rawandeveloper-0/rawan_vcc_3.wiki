@@ -9,7 +9,11 @@ Steps:
 3. Adjust strength and temperature.
 4. Start the brewing process.
 
-For licensing information see the License file in the repository.
+## License
+
+For license information see the project license file.
+
+https://github.com/rawandeveloper-0/rawan_vcc_3/blob/main/LICENSE
 
 
 <hr>
